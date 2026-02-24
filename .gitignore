@@ -1,0 +1,24 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+
+# Generated image files (ppm converted from jpg)
+*.ppm
+
+# Binary data files
+*.bin
+
+# Text output files
+*.txt
+
+# Build directories
+build/
+bin/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
