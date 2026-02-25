@@ -76,3 +76,6 @@ run
 ./imageToFlattenList.exe test.jpg
 ```
 
+ - the initial commit is a code that can only work with one image as an argument
+ - the sec commit work with only folder that have direct images in them with no folder between them , it can have multiple folder as agruments
+ - the thirst commit (comming soon)
