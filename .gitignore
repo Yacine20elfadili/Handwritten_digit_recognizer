@@ -22,3 +22,6 @@ bin/
 # Windows
 Thumbs.db
 desktop.ini
+
+# OutPut
+out/
